@@ -1,5 +1,7 @@
 # Welcome to [TeeGrid](https://www.steema.com/product/gridnet) for .NET
 
+TeeGrid for NET is a native c# Grid control currently available for Winform projects and NET Core, for use as an ASP.Net Core MVC chart rendering to directly to [jsGrid](http://js-grid.com/) grids.
+
 ### Starting Guide
 
 - [Installing TeeGrid](https://github.com/Steema/TeeGrid-for-.NET/wiki/2.-Installation)
