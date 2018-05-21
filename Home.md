@@ -9,3 +9,5 @@ TeeGrid for NET is a native c# Grid control currently available for Winform proj
 - [Using TeeGrid](https://github.com/Steema/TeeGrid-for-.NET/wiki/3.-Getting-Started#using-teegrid)
 
 - [Library Reference](https://github.com/Steema/TeeGrid-for-.NET/wiki/3.-Library-Reference)
+
+- [Installing the TeeGrid license](https://github.com/Steema/TeeGrid-for-.NET/wiki/4.-Activating-the-TeeGrid-license)
